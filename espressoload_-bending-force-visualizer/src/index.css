@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  
+  --color-bg: #0C0D0E;
+  --color-surface: #1A1C1E;
+  --color-accent: #38BDF8;
+  --color-warning: #F87171;
+  --color-ink: #E2E8F0;
+  --color-ink-dim: #94A3B8;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink antialiased font-sans;
+  }
+}
+
+.glass {
+  @apply bg-surface/70 backdrop-blur-xl border border-white/10;
+}
+
+.param-slider {
+  @apply w-full h-1 bg-white/10 rounded-full appearance-none cursor-pointer accent-accent hover:bg-white/20 transition-colors;
+}
+
+.label-mono {
+  @apply font-mono text-[10px] uppercase tracking-[0.2em] text-ink-dim;
+}
+
+.value-large {
+  @apply text-5xl font-extralight tracking-tighter text-accent;
+}
+
+.stat-card {
+  @apply bg-black/20 border-l-2 border-accent p-4 rounded-r-lg;
+}
